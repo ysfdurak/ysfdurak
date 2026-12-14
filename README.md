@@ -28,4 +28,29 @@ Most tools run in the browser and keep your files on your own computer. Many als
 | [**İvme**](https://github.com/ysfdurak/ivme-oneri-kaizen) | Employee suggestion and kaizen system, from idea to savings and reward. [Live](https://ivme.ysfdurak.com) |
 | [**Pusula**](https://github.com/ysfdurak/pusula-is-takip) | Work and team tracking for operations teams, with MCP. [Live](https://pusula.ysfdurak.com) |
 | [**Deadline Odds**](https://github.com/ysfdurak/termin-olasiligi) | Monte Carlo schedule risk: what is the chance we finish by date X? [Live](https://termin.ysfdurak.com) |
-| [**Emanet**](https://github.com/ysfdurak/emanet) | Key-person dependency risk map and ML-based support call routing.
+| [**Emanet**](https://github.com/ysfdurak/emanet) | Key-person dependency risk map and ML-based support call routing. [Live](https://emanet.ysfdurak.com) |
+
+#### 🔧 Maintenance & safety
+
+[Nabız](https://github.com/ysfdurak/nabiz) (TPM phone app, OEE, [live](https://nabiz.ysfdurak.com)) · [Arıza Defteri](https://github.com/ysfdurak/ariza-defteri) (failure log, MTBF/MTTR, [live](https://ariza.ysfdurak.com)) · [Nabız Analiz](https://github.com/ysfdurak/nabiz-analiz) (Weibull, reliability, [live](https://nabiz.ysfdurak.com/#/analiz)) · [Kalkan](https://github.com/ysfdurak/kalkan) (hazard reporting, Fine-Kinney) · [Zimmet](https://github.com/ysfdurak/zimmet) (equipment checkout with QR)
+
+#### 🎓 Learning (in Turkish)
+
+**[Kesit](https://ysfdurak.github.io)**: hands-on data training with real data in the browser: [SQL](https://github.com/ysfdurak/kesit-sql) · [Power BI](https://github.com/ysfdurak/kesit-powerbi) · [Python](https://github.com/ysfdurak/kesit-python) · [Excel](https://github.com/ysfdurak/kesit-excel) · [Statistics](https://github.com/ysfdurak/kesit-istatistik)
+
+Also: [İngilizce Atölyesi](https://github.com/ysfdurak/ingilizce-ogrenme-atolyesi) (English for Turkish speakers) · [Diyalog Atölyesi](https://github.com/ysfdurak/diyalog-atolyesi) (asking the right questions) · [Aday Atölyesi](https://github.com/ysfdurak/aday_atolyesi) (interview prep)
+
+---
+
+<details>
+<summary><b>🇹🇷 Türkçe</b></summary>
+
+**Sahadan karara.** Depo operasyonlarında süreç ve sistem yalınlaştırma üzerine çalışan bir endüstri mühendisiyim. Sahada gördüğüm sorunlar için araçlar geliştiriyorum: veri, raporlama, bakım, iş güvenliği ve eğitim.
+
+Araçların çoğu tarayıcıda çalışır, dosyalarınız bilgisayarınızdan çıkmaz. Birçoğunda aynı çekirdeği Claude'dan kullanmanızı sağlayan bir MCP sunucusu da var.
+
+Kişisel, okul ve şirket içi kullanım ücretsizdir. Kurumunuzda kullanıyorsanız haber verirseniz sevinirim: [iletisim@ysfdurak.com](mailto:iletisim@ysfdurak.com) · [ysfdurak.com](https://ysfdurak.com)
+
+</details>
+
+<sub>Most projects are source-available under PolyForm Shield 1.0.0: free for personal, school and in-company use.</sub>
