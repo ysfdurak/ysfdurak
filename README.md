@@ -26,13 +26,13 @@ Most tools run in the browser and keep your files on your own computer. Many als
 | [**Video Time Study**](https://github.com/ysfdurak/video-zaman-etudu) | Split work into elements on video and get the standard time. [Live](https://zaman-etudu.ysfdurak.com) |
 | [**Duruş**](https://github.com/ysfdurak/durus-ergonomi) | Video-based ergonomics (posture risk) analysis. Video never leaves the device. [Live](https://durus.ysfdurak.com) |
 | [**İvme**](https://github.com/ysfdurak/ivme-oneri-kaizen) | Employee suggestion and kaizen system, from idea to savings and reward. [Live](https://ivme.ysfdurak.com) |
-| [**Pusula**](https://github.com/ysfdurak/pusula-is-takip) | Work and team tracking for operations teams, with MCP. |
+| [**Pusula**](https://github.com/ysfdurak/pusula-is-takip) | Work and team tracking for operations teams, with MCP. [Live](https://pusula.ysfdurak.com) |
 | [**Deadline Odds**](https://github.com/ysfdurak/termin-olasiligi) | Monte Carlo schedule risk: what is the chance we finish by date X? [Live](https://termin.ysfdurak.com) |
-| [**Emanet**](https://github.com/ysfdurak/emanet) | Key-person dependency risk map and ML-based support call routing. |
+| [**Emanet**](https://github.com/ysfdurak/emanet) | Key-person dependency risk map and ML-based support call routing. [Live](https://emanet.ysfdurak.com) |
 
 #### 🔧 Maintenance & safety
 
-[Nabız](https://github.com/ysfdurak/nabiz) (TPM phone app, OEE) · [Arıza Defteri](https://github.com/ysfdurak/ariza-defteri) (failure log, MTBF/MTTR) · [Nabız Analiz](https://github.com/ysfdurak/nabiz-analiz) (Weibull, reliability) · [Kalkan](https://github.com/ysfdurak/kalkan) (hazard reporting, Fine-Kinney) · [Zimmet](https://github.com/ysfdurak/zimmet) (equipment checkout with QR)
+[Nabız](https://github.com/ysfdurak/nabiz) (TPM phone app, OEE, [live](https://nabiz.ysfdurak.com)) · [Arıza Defteri](https://github.com/ysfdurak/ariza-defteri) (failure log, MTBF/MTTR) · [Nabız Analiz](https://github.com/ysfdurak/nabiz-analiz) (Weibull, reliability) · [Kalkan](https://github.com/ysfdurak/kalkan) (hazard reporting, Fine-Kinney) · [Zimmet](https://github.com/ysfdurak/zimmet) (equipment checkout with QR)
 
 #### 🎓 Learning (in Turkish)
 
