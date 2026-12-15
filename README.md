@@ -36,9 +36,13 @@ Most tools run in the browser and keep your files on your own computer. Many als
 
 #### 🎓 Learning (in Turkish)
 
-**[Kesit](https://ysfdurak.github.io)**: hands-on data training with real data in the browser: [SQL](https://github.com/ysfdurak/kesit-sql) · [Power BI](https://github.com/ysfdurak/kesit-powerbi) · [Python](https://github.com/ysfdurak/kesit-python) · [Excel](https://github.com/ysfdurak/kesit-excel) · [Statistics](https://github.com/ysfdurak/kesit-istatistik)
+**[Kesit](https://kesit.ysfdurak.com/?lang=en)**: hands-on data training with real data in the browser: [SQL](https://github.com/ysfdurak/kesit-sql) · [Power BI](https://github.com/ysfdurak/kesit-powerbi) · [Python](https://github.com/ysfdurak/kesit-python) · [Excel](https://github.com/ysfdurak/kesit-excel) · [Statistics](https://github.com/ysfdurak/kesit-istatistik)
 
 Also: [İngilizce Atölyesi](https://github.com/ysfdurak/ingilizce-ogrenme-atolyesi) (English for Turkish speakers) · [Diyalog Atölyesi](https://github.com/ysfdurak/diyalog-atolyesi) (asking the right questions) · [Aday Atölyesi](https://github.com/ysfdurak/aday_atolyesi) (interview prep)
+
+#### 🎲 Side project
+
+[**Kıvılcım**](https://github.com/ysfdurak/kivilcim-zihin-oyunlari): 50 short mind games in 7 areas, in English and Turkish, for phone and browser. No account, no ads. [Play](https://kivilcim.ysfdurak.com/?lang=en)
 
 ---
 
