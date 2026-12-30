@@ -29,7 +29,7 @@ Most tools run in the browser and keep your files on your own computer. Many als
 
 | Project | What it does |
 |---|---|
-| [**Query Map**](https://github.com/ysfdurak/sorgu-haritasi) | Read any SQL without running it: join map, column lineage, 41 risk rules. 8 dialects, dbt, Power BI, VS Code & MCP. [Live](https://sorgu-haritasi.ysfdurak.com/?lang=en) |
+| [**Query Map**](https://github.com/ysfdurak/sorgu-haritasi) | Read any SQL without running it: join map, column lineage, 49 risk rules. 8 dialects, dbt, Power BI, VS Code & MCP. [Live](https://sorgu-haritasi.ysfdurak.com/?lang=en) |
 | [**Measure Sieve**](https://github.com/ysfdurak/measure-sieve) | Find and safely remove unused measures, columns and tables in Power BI. Lineage and handover docs. [Live](https://measure-sieve.ysfdurak.com/?lang=en) |
 | [**Kıyas**](https://github.com/ysfdurak/kiyas) | Compare two Excel/CSV files and export the differences. [Live](https://kiyas.ysfdurak.com/?lang=en) |
 | [**Sırdaş**](https://github.com/ysfdurak/sirdas) | Mask sensitive data before sending it to AI, restore it in the answer. [Live](https://sirdas.ysfdurak.com/en/) |
