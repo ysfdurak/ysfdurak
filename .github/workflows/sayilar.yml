@@ -1,0 +1,39 @@
+# Profildeki proje sayıları her gün projelerin sayilar.json dosyasından güncellenir.
+name: Profil sayıları
+
+on:
+  schedule:
+    - cron: '37 5 * * *'
+  workflow_dispatch:
+    inputs:
+      onayla:
+        description: Düşen ya da çok artan sayı da yazılsın
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sayilar
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - id: yaz
+        env:
+          ONAYLA: ${{ inputs.onayla || false }}
+        run: node .github/araclar/sayilar.mjs
+      - if: always()
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Proje sayıları güncellendi" README.md
+          git push
